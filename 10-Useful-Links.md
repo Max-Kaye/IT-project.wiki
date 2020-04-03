@@ -9,3 +9,5 @@
 * Project
   * Slides - https://docs.google.com/spreadsheets/d/1QnUJTvgTJl2Pm28-xQ1fdCv0RQLiXCrrWPz3wyyuPws/edit?usp=sharing
   * Spreadsheet - https://docs.google.com/spreadsheets/d/1QnUJTvgTJl2Pm28-xQ1fdCv0RQLiXCrrWPz3wyyuPws/edit?ts=5e830ca6#gid=0
+* General
+  * CompSci Videos - https://www.youtube.com/playlist?list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo
