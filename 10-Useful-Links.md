@@ -1,8 +1,9 @@
 * Python
   * Python + MySql Tutorial: https://www.w3schools.com/python/python_mysql_getstarted.asp
-  * Python conventions - https://www.python.org/dev/peps/pep-0008/* Github Code - https://github.com/Max-Kaye/IT-project
-  * Python Tutorials - https://www.w3schools.com/python/python_comments.asp
-  * Python Docs - https://docs.python.org/2.7/index.html
+  * Conventions - https://www.python.org/dev/peps/pep-0008/* Github Code - https://github.com/Max-Kaye/IT-project
+  * Tutorials - https://www.w3schools.com/python/python_comments.asp
+  * Documentation - https://docs.python.org/2.7/index.html
+  * Unit Testing - https://docs.python.org/2.7/library/unittest.html
 * SQL
   * Tutorials - https://www.w3schools.com/sql/sql_intro.asp
 * Project
