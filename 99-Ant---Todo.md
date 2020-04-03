@@ -1,4 +1,5 @@
 - github actions
+- yoyo https://ollycope.com/software/yoyo/latest/
 - create a second DB instance for prod
 - secure data in public project, like passwords?
 - add service and repository in code
