@@ -1,3 +1,4 @@
+- jenkins with e2e tests using docker and deploy to prod
 - github actions - see link in [98](../98-GitHub-Actions) - which includes secrets in actions
 - yoyo https://ollycope.com/software/yoyo/latest/
 - create a second DB instance for prod
