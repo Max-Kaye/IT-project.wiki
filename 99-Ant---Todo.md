@@ -1,6 +1,4 @@
-- github actions
+- github actions - see link in 99 - which includes secrets in actions
 - yoyo https://ollycope.com/software/yoyo/latest/
 - create a second DB instance for prod
-- secure data in public project, like passwords?
-- add service and repository in code
 - codepen accounts for all
