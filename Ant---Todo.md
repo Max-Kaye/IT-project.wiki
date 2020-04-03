@@ -1,0 +1,4 @@
+- github actions
+- create a second DB instance for prod
+- secure data in public project, like passwords?
+- add service and repository in code
