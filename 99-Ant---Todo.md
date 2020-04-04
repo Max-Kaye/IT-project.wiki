@@ -1,4 +1,5 @@
 - jenkins e2e tests using docker https://pythonspeed.com/articles/test-your-docker-build/
+- use a secret and change the current token - https://help.github.com/en/actions/configuring-and-managing-workflows/creating-and-storing-encrypted-secrets
 - yoyo https://ollycope.com/software/yoyo/latest/
 - create a second DB instance for prod
 - codepen accounts for all
