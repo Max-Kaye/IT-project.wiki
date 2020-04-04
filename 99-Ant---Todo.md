@@ -1,4 +1,5 @@
-- jenkins with e2e tests using docker and deploy to prod
+- jenkins e2e tests using docker https://pythonspeed.com/articles/test-your-docker-build/
+- github hook to trigger jenkins: https://plugins.jenkins.io/github/, https://dzone.com/articles/adding-a-github-webhook-in-your-jenkins-pipeline
 - github actions - see link in [98](../98-GitHub-Actions) - which includes secrets in actions
 - yoyo https://ollycope.com/software/yoyo/latest/
 - create a second DB instance for prod
