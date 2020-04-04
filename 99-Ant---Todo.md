@@ -1,10 +1,5 @@
 - jenkins e2e tests using docker https://pythonspeed.com/articles/test-your-docker-build/
-- github hook to trigger jenkins
-  - EASIEST? https://medium.com/faun/triggering-jenkins-build-on-push-using-github-webhooks-52d4361542d4
-  - https://plugins.jenkins.io/github/
-  - https://dzone.com/articles/adding-a-github-webhook-in-your-jenkins-pipeline
-  - https://github.com/appleboy/jenkins-action
-- github actions - see link in [98](../98-GitHub-Actions) - which includes secrets in actions
 - yoyo https://ollycope.com/software/yoyo/latest/
 - create a second DB instance for prod
 - codepen accounts for all
+- backup jenkins
