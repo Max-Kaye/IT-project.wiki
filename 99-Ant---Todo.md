@@ -4,3 +4,4 @@
 - create a second DB instance for prod
 - codepen accounts for all
 - backup jenkins
+- discord bot: https://realpython.com/how-to-make-a-discord-bot-python/
