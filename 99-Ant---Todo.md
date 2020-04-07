@@ -1,3 +1,4 @@
+- session hijacking - build a server which my injected javascript can send to. it should send all the cookies! then i can steal someones session
 - jenkins e2e tests using docker https://pythonspeed.com/articles/test-your-docker-build/
 - use a secret and change the current token - https://help.github.com/en/actions/configuring-and-managing-workflows/creating-and-storing-encrypted-secrets
 - yoyo https://ollycope.com/software/yoyo/latest/
