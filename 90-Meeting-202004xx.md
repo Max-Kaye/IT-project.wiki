@@ -1,0 +1,6 @@
+- progress on security tasks?
+- one video
+- go through branching in presentation slide 2
+- start work!
+- python conventions: https://www.python.org/dev/peps/pep-0008/
+- requirements.txt and dependency management
