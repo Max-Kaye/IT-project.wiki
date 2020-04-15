@@ -1,3 +1,7 @@
+- while loops and dictionaries
+- break, continue
+- tuples, sets
+- try / catch
 - progress on security tasks?
 - one video
 - go through branching in presentation slide 2
